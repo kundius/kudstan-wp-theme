@@ -1,0 +1,54 @@
+.header-new-year-left {
+  background: url('../images/ng-left-top-1-red.png') no-repeat 50% 50%;
+  width: 428px;
+  height: 518px;
+  position: absolute;
+  top: -40px;
+  left: -320px;
+  pointer-events: none;
+  z-index: -1;
+
+  @media (--max-lg) {
+    top: 0;
+  }
+}
+
+.header-new-year-right {
+  background: url('../images/ng-right-top-1.png') no-repeat;
+  width: 398px;
+  height: 126px;
+  position: absolute;
+  top: -40px;
+  right: -130px;
+  pointer-events: none;
+  z-index: -1;
+
+  @media (--max-lg) {
+    top: 0;
+  }
+
+  @media (max-width: 479px) {
+    right: -280px;
+  }
+}
+
+.header-new-year-middle {
+  background: url('../images/ng-middle-top-1.png') no-repeat;
+  height: 42px;
+  position: absolute;
+  pointer-events: none;
+  left: 50%;
+  top: -40px;
+  width: 133px;
+  transform: translateX(-50%);
+
+  @media (--max-lg) {
+    top: 0;
+  }
+}
+
+[data-sticky-header="active"] .header-new-year-left,
+[data-sticky-header="active"] .header-new-year-right,
+[data-sticky-header="active"] .header-new-year-middle {
+  top: 0;
+}

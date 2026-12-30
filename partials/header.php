@@ -28,6 +28,12 @@
 <div class="header" data-sticky-header data-mobile-menu="closed">
   <div class="container">
     <div class="header-layout">
+      <?php if (is_new_year()): ?>
+        <div class="header-new-year-left"></div>
+        <div class="header-new-year-right"></div>
+        <div class="header-new-year-middle"></div>
+      <?php endif; ?>
+
       <a href="/" class="header-logo">
         <img src="<?php bloginfo('template_url'); ?>/assets/logo.svg" alt="" />
       </a>
